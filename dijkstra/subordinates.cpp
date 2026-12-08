@@ -4,12 +4,6 @@ using namespace std;
 vector<vector<int>> filhos;
 vector<int> somas;
 
-void dfs(int vertice, int num) {
-    somas[vertice]+=10;
-    for (int v : filhos[vertice]) {
-        dfs(v, num); 
-    }
-}
 
 int main() {
     int n;
