@@ -11,8 +11,9 @@ void uni(int x, int y){
 }
 int main(){
     int n,m;
-    vector<int>id(n+1);
-    for (int i =0; i<=n;n++){
+    cin>>n>>m;
+    id = vector<int>(n+1);
+    for (int i =0; i<=n;i++){
         id[i]=i;
     }
     while(m--){
