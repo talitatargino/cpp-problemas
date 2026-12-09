@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
+
 vector<int>id,sz;
 int find(int x){
     return id[x]= (id[x]==x ? x : find(x));
@@ -26,7 +27,7 @@ int main(){
         cin>>a>>b>>c;
         g.emplace_back(c,a,b);
     }
-    int ans =0;
+    long long ans =0;
     sort(g.begin(), g.end());
     for (auto [c,a,b]: g){
         if(find(a)!=find(b)){
