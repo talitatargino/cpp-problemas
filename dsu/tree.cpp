@@ -14,6 +14,7 @@ void uni(int x, int y){
 }
 int main(){
     int n,m;
+    cin>>n>>m;
     vector<tuple<int,int,int>>g;
     sz = vector<int>(n+1,1);
     id = vector<int>(n+1);
