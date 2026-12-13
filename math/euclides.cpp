@@ -1,9 +1,10 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int euclides(int a, int b){
-    int r = 0;
+long long euclides(long long a, long long b){
+
     if(a<b)swap(a,b);
+    long long r = b ;
     while(true){
         if( a%b ==0)return r;
         r = a%b;
@@ -11,18 +12,34 @@ int euclides(int a, int b){
         b = r;
     }
 }
+long long conta_divisores(long long a){
+    if (a == 1) return 1;
+    long long out = 2;
+    long long i =2;
+    while(i*i<= a){
+        if(a%i==0){
+            if(i*i==a)out++;
+            else out+=2;
+        }
+        i++;
+    }
+    return out;
+}
 int main(){
-    int n;
+    // Otimização essencial para ler 4 * 10^5 números rápido
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    long long n;
     cin>>n;
-    int p;
+    long long p;
     cin>>p;
     n--;
-    int mdc = p;
+    long long mdc = p;
     while(n--){
-        int a;
+        long long a;
         cin>>a;
-        mdc = euclides(p , a );
+        mdc = euclides(p,a);
         p = mdc;
     }
-    cout<<mdc<<endl;
+    cout<<conta_divisores(mdc)<<endl;
 }
