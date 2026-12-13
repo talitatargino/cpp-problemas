@@ -1,15 +1,19 @@
-include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int main(){
-    int n,k;
-    cin>>n>>k;
-    long long impares = n/2;
-    if (n%2!=0)impares++;
-    int a1 = 2;
-    if(k<=impares){
-        a1= 1;
+
+int main() {
+    long long n, k;
+    cin >> n >> k;
+
+    long long impares = (n + 1) / 2;
+    long long an = 0;
+
+    if (k <= impares) {
+        an = 1 + (k - 1) * 2;
+    } else {
+        an = 2 + (k - impares - 1) * 2;
     }
-    int an= a1+ (n-1)*2;
-    cout<<an<<endl;
-    
+
+    cout << an << endl;
+    return 0;
 }
