@@ -15,14 +15,15 @@ long long euclides( long long x,long long y){
 int main(){
     int n;
     cin>>n;
-    long long p;cin>>p;
+    long long mdc;cin>>mdc;
     n--;
-    long long mdc = p;
+    vector<long long>v;
     while(n--){
         long long a ;
         cin>>a;
-        long long mdc = euclides(n,a);
-        p = a;
+        mdc = euclides(mdc,a);
+        v.push_back(mdc);
     }
-    cout<<mdc<<endl;
+    long long mx = *max_element(v.begin(),v.end());
+    cout<<mx<<endl;
 }
