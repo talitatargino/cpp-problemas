@@ -3,7 +3,9 @@ using namespace std;
 int main(){
     int n;
     cin>>n;
-    if(n==1)return 0;
+    if(n==1){
+    cout<<0;
+    return 0;}
     vector<bool>primo(n+1,true);
     primo[0]= false;
     if(n>=1)primo[1]=false;
@@ -20,7 +22,8 @@ int main(){
         for (int j =1;j<=i;j++){
             if(primo[j] && i%j==0)conta++;
         }
-        if(conta>=2)ans++;
+        i++;
+        if(conta==2)ans++;
     }
     cout<<ans<<endl;
 }
