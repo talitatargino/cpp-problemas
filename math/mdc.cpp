@@ -17,10 +17,12 @@ int main(){
     cin>>n;
     long long p;cin>>p;
     n--;
+    long long mdc = p;
     while(n--){
         long long a ;
         cin>>a;
         long long mdc = euclides(n,a);
         p = a;
     }
+    cout<<mdc<<endl;
 }
