@@ -5,17 +5,17 @@ int main(){
     long long t;
     cin>>t;
     while(t--){
-        long long n;cin>>n;
+        long long n;
+        cin>>n;
         bool achouA= false;
         long long a = 0, b=0;
-
         bool achouB = false;
         for (long long i=1;i*i<=n;i++){
             if(n%i==0 && !achouA){
                 achouA =true;
                 n/=a;
             }
-            else if(n%i==0 && !achouB%% achouA){
+            else if(n%i==0 && !achouB && achouA){
                 achouB =true;
                 n/=b;
             }
