@@ -10,17 +10,20 @@ int main(){
         bool achouA= false;
         long long a = 0, b=0;
         bool achouB = false;
-        for (long long i=1;i*i<=n;i++){
+        for (long long i=2;i*i<=n;i++){
             if(n%i==0 && !achouA){
                 achouA =true;
+                a =i;
                 n/=a;
             }
             else if(n%i==0 && !achouB && achouA){
                 achouB =true;
+                b =i;
                 n/=b;
+                break;
             }
         }
-        if(!achouA || !achouB|| n<b){
+        if(!achouA || !achouB|| n<=b){
             cout<<"NO"<<endl;
         }
         else{
