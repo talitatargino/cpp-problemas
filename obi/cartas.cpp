@@ -7,19 +7,19 @@ int main(){
     for(int i =0;i<5;i++){
         cin>>v[i];
     }
-    while(true){
-        for(int i =0;i<4;i++){
-            if(v[i]>v[i+1]){
-                c= false;
+    for(int i =0;i<4;i++){
+        if(v[i]>v[i+1]){
+            c= false;
             }
-            if(v[i]<v[i+1]){
-                d= false;
+        if(v[i]<v[i+1]){
+            d= false;
             }
-            if(!c && !d){
-                cout<<"N";
-                break;
+        if(!c && !d){
+            cout<<"N";
+            return 0;
             }
-        }
+        
+
     }
     if(c)cout<<"C"<<endl;
     else cout<<"D"<<endl;
